@@ -1,2 +1,2 @@
-# My Pony World 1.0
-Alle Dateien in das Hauptverzeichnis eines GitHub-Repositories hochladen. Settings → Pages → Deploy from a branch → main / (root) → Save. Die angezeigte URL öffnen. Android: Browsermenü → App installieren / Zum Startbildschirm. iPhone: Safari → Teilen → Zum Home-Bildschirm. Spielstände sind lokal pro Browser/Gerät; kein Mehrspieler. Keine externen Abhängigkeiten.
+# My Pony World 1.1
+Alle sechs Dateien in das bestehende GitHub-Pages-Repository hochladen und ersetzen. Lokaler Spielstand bleibt unter demselben Speicherschlüssel. Besitzername wird beim ersten Start der neuen Version abgefragt. Keine Online-Synchronisierung.
